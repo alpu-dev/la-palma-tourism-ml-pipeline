@@ -8,3 +8,6 @@ with open("istac_config.json") as f:
 
 # Extract data using the provided configuration
 istac_requests_data, istac_data_names = extract_data(istac_config)
+
+# Load the extracted data into a duckdb
+load_to_duckdb(istac_requests_data)
