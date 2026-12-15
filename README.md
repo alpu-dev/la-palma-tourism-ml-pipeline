@@ -10,6 +10,7 @@ End-to-end pipeline to predict tourism employment in La Palma: ingests six ISTAC
 4. Airport passengers by origin
 5. Cruise passengers by origin
 6. Tourist spending by category
+
 Data is downloaded with [`istacpy`](https://pypi.org/project/istacpy/) and the ISTAC REST API.
 
 ## Project structure

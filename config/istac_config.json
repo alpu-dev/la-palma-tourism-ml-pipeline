@@ -1,0 +1,44 @@
+{
+    "tourism_employment": {
+        "agencyid": "ISTAC",
+        "resourceid": "E58015B_000012",
+        "version": "~latest",
+        "dim": "NACIONALIDAD:_T,LUGAR_COTIZACION:ES707,SITUACION_EMPLEO:_T",
+        "as_dataframe": true
+    },
+    "overnight_stays_nationality": {
+        "agencyid": "ISTAC",
+        "resourceid": "C00065A_000036",
+        "version": "~latest",
+        "dim": "TERRITORIO:ES707,NACIONALIDAD:ES|DE|DK|NO|NL|GB|SE",
+        "as_dataframe": true
+    },
+    "tourists": {
+        "agencyid": "ISTAC",
+        "resourceid": "E16028B_000011",
+        "version": "~latest",
+        "dim": "TIPO_VIAJERO:TURISTA,LUGAR_RESIDENCIA:ES_XIC|DE|NL|5100_L1|GB,TERRITORIO:ES707,MEDIDAS:TURISTAS",
+        "as_dataframe": true
+    },
+    "airport_tourists": {
+        "agencyid": "ISTAC",
+        "resourceid": "C00017A_000004",
+        "version": "~latest",
+        "dim": "SERVICIO_AEREO:COMMERCIAL,AEROPUERTO_BASE:ES_GCLA,AEROPUERTO_ESCALA:ES_XES70|FOREIGN",
+        "as_dataframe": true
+    },
+    "port_tourists": {
+        "agencyid": "ISTAC",
+        "resourceid": "C00061A_000001",
+        "version": "~latest",
+        "dim": "PUERTOS:ESSPC,SERVICIO_MARITIMO:CRUCERO",
+        "as_dataframe": true
+    },
+    "expenses": {
+        "agencyid": "ISTAC",
+        "resourceid": "C00028A_000002",
+        "version": "~latest",
+        "dim": "TERRITORIO:ES707,PAIS_RESIDENCIA:ES_XIC|DE|NL|5100_L1|GB,MEDIDAS:GASTO,CONCEPTOS_GASTOS_TURISTICOS:ALOJAMIENTO|TRANSPORTE_VUELOS|OTROS_GASTOS_TURISTICOS",
+        "as_dataframe": true
+    }
+}

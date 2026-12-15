@@ -1,0 +1,7 @@
+{
+    "data_path": "data/",
+    "raw_data_path": "data/raw/",
+    "processed_data_path": "data/processed/",
+    "models_path": "models/",
+    "istac_config_path": "config/istac_config.json"
+}
